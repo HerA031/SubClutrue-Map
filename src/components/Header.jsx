@@ -10,14 +10,11 @@ const Header = () => {
     <header className='fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white lg:sticky lg:top-0 lg:h-screen lg:shrink-0 lg:border-r lg:border-t-0'>
       <div className='flex h-full items-center px-2 lg:flex-col lg:items-stretch lg:px-3 lg:py-5'>
         <NavLink to="/map" className='mb-8 hidden flex-col items-center gap-1 lg:flex'>
-          <div className='flex h-11 w-11 items-center justify-center rounded-xl bg-blue-600 text-white shadow-sm'>
-            <svg viewBox="0 0 24 24" className='h-5 w-5' fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round">
-              <path d="M2 8.5a15 15 0 0 1 20 0" />
-              <path d="M5.5 12.5a10 10 0 0 1 13 0" />
-              <path d="M9 16.3a5 5 0 0 1 6 0" />
-              <circle cx="12" cy="20" r="1" fill="currentColor" />
-            </svg>
-          </div>
+          <img
+            src="/favicon.svg"
+            alt="Play Spot"
+            className='h-11 w-11 rounded-xl shadow-sm'
+          />
           <div className='text-xs font-bold tracking-tight'>Play Spot</div>
         </NavLink>
         <nav className='flex w-full pag-1 lg:flex-col lg:gap-2'>

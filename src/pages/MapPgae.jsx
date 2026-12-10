@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react'
-import MapView from '../components/MapView'
+import MapView, {getDirectionUrl} from '../components/MapView'
 import playData from '../assets/play.json'
 import { useLocation } from 'react-router-dom'
 import { useFavoritesContext } from '../contexts/FavoritesContext'
@@ -67,7 +67,7 @@ const MapPage = () => {
       </section>
       <aside className='flex min-h-0 flex-col overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm lg:order-first'>
         <div className='px-5 pt-4'>
-          <h2 className='text-base font-bold'>Wifi Spot</h2>
+          <h2 className='text-base font-bold'>Play Spot</h2>
           <p className='mt-1 text-xs text-slate-500'>
             전체 {playData.length.toLocaleString()}건 중
             <b className='text-blue-600'>
@@ -122,6 +122,9 @@ const MapPage = () => {
               >
                 {isFavorite(item) ? '❤' : '♡'}
               </span>
+              <a href={getDirectionUrl(item)} target="_blank" rel="noreferror"  className="mt-2 inline-block rounded bg-yellow-300 px-2 py-0.5 text-xs font-semibold text-slate-900">
+                길찾기
+              </a>
             </li>
           ))}
 
